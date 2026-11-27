@@ -34,10 +34,7 @@ I'm Vishva Kumar, currently pursuing Artificial Intelligence and Machine Learnin
 
 ## 📂 Featured Areas
 
-* Artificial Intelligence & Machine Learning
 * Full-Stack Web Development
-* Data Structures & Algorithms
-* Python Development
 * Academic and Personal Projects
 
 ## 🎯 Goal
